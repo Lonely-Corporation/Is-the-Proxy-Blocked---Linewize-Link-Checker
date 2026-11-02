@@ -1,7 +1,6 @@
 # Website Block Checker
-###### More of a Linewize tool
 ### A nice tool
-Checking if proxy links are blocked using brute forcing style.
+Checking if proxy links are blocked by searching for key words.
 ## How to Use
 1. Make sure you have python installed
 2. Clone the repo
